@@ -71,7 +71,6 @@ def main():
                 print("Game over!")
                 sys.exit()
 
-
         for a in asteroids:
             for i in shots:
                 if a.collides_with(i):
