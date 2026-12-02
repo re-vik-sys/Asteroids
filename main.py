@@ -77,18 +77,6 @@ def main():
                     log_event("asteroid_shot")
                     Asteroid.split(a)
 
-
-
-
-
-
-
-
-
-
-
-
-
         pygame.display.flip() # be advised to always to call this last as it refreshes the screen
 
 
